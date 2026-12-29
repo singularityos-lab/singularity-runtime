@@ -4,7 +4,7 @@
   "name": "Sinty Runtime",
   "description": "Runtime component for Sinty Desktop.",
   "version": "0.1.0",
-  "image": "ghcr.io/singularityos-lab/singularity-runtime-cpak@sha256:8e6533383e449a337ab96dc24471ff03f26875ada940a371f3bd57884808222f",
+  "image": "ghcr.io/singularityos-lab/singularity-runtime-cpak@sha256:1288f17a04d50cfa20143e9e3dc6cba5f2cac644797e5e8c38635a29b18e4e93",
   "binaries": [
     "/usr/bin/dbus-run-session"
   ],
